@@ -14,9 +14,9 @@ load_dotenv()
 
 # 2. Initialize Groq LLM
 llm = ChatGroq(
-    model=os.getenv("GROQ_MODEL"),
+    model=st.secrets["GROQ_MODEL"],
     temperature=0,
-    api_key=os.getenv("GROQ_API_KEY")
+    api_key=st.secrets["GROQ_API_KEY"]
 )
 
 
