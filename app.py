@@ -1,6 +1,6 @@
 
 import os
-from dotenv import load_dotenv
+
 
 from langchain_groq import ChatGroq
 from langchain.agents import create_agent
@@ -9,7 +9,7 @@ import streamlit as st
 
 
 # 1. Load API key
-load_dotenv()
+
 
 
 # 2. Initialize Groq LLM
